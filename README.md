@@ -7,7 +7,7 @@
   <img src="https://img.shields.io/badge/Board-Zynq--7000-informational" />
 </p>
 
-Personal repository containing project works for the **Digital Systems Design** course.
+Projects from the **Digital Systems Design** course.
 It focuses on the basic FPGA design flow and VHDL-based digital design: RTL, constraints, simulation (where applicable), synthesis/implementation, and validation on real hardware.
 
 ## Scope
